@@ -1,0 +1,90 @@
+{
+  "account-add": {
+    "anim": "drawIn",
+    "file": "account-add.svg"
+  },
+  "account-alert-loop": {
+    "anim": "pulse",
+    "file": "account-alert-loop.svg"
+  },
+  "account-alert": {
+    "anim": "drawIn",
+    "file": "account-alert.svg"
+  },
+  "account-delete": {
+    "anim": "drawIn",
+    "file": "account-delete.svg"
+  },
+  "account-remove": {
+    "anim": "drawIn",
+    "file": "account-remove.svg"
+  },
+  "account": {
+    "anim": "drawIn",
+    "file": "account.svg"
+  },
+  "blocks-shuffle-loading": {
+    "anim": "spin",
+    "file": "blocks-shuffle-loading.svg"
+  },
+  "calendar-twotone": {
+    "anim": "drawIn",
+    "file": "calendar-twotone.svg"
+  },
+  "clock": {
+    "anim": "spin",
+    "file": "clock.svg"
+  },
+  "close-square-twotone": {
+    "anim": "drawIn",
+    "file": "close-square-twotone.svg"
+  },
+  "cog": {
+    "anim": "spin",
+    "file": "cog.svg"
+  },
+  "confirm-square-twotone": {
+    "anim": "drawIn",
+    "file": "confirm-square-twotone.svg"
+  },
+  "downloading-loop": {
+    "anim": "spin",
+    "file": "downloading-loop.svg"
+  },
+  "file-document-plus-filled": {
+    "anim": "drawIn",
+    "file": "file-document-plus-filled.svg"
+  },
+  "hazard-lights-off-loop": {
+    "anim": "pulse",
+    "file": "hazard-lights-off-loop.svg"
+  },
+  "home-md": {
+    "anim": "drawIn",
+    "file": "home-md.svg"
+  },
+  "log-in": {
+    "anim": "drawIn",
+    "file": "log-in.svg"
+  },
+  "log-out": {
+    "anim": "drawIn",
+    "file": "log-out.svg"
+  },
+  "moon-filled-loop": {
+    "anim": "pulse",
+    "file": "moon-filled-loop.svg"
+  },
+  "moon-filled-to-sunny-filled-loop-transition": {
+    "anim": "pulse",
+    "file": "moon-filled-to-sunny-filled-loop-transition.svg"
+  },
+  "uploading-loop": {
+    "anim": "spin",
+    "file": "uploading-loop.svg"
+  },
+  "wifi-fade-loading": {
+    "anim": "pulse",
+    "file": "wifi-fade-loading.svg"
+  }
+}

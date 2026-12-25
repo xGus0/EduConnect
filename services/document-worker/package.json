@@ -1,0 +1,13 @@
+{
+  "name": "educonnect-document-worker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=26.7.0" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "start": "node src/main.ts",
+    "once": "node src/main.ts --once",
+    "health": "node src/main.ts --check"
+  }
+}

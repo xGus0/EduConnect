@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy">#FF0A1030</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="bgApp">#FFF8F9FF</color>
+    <color name="purple">#FF7B61FF</color>
+    <color name="cyan">#FF00E5FF</color>
+    <color name="mint">#FF2CFFB3</color>
+    <color name="coral">#FFFF7A9A</color>
+    <color name="text">#FF1A1A2E</color>
+    <color name="muted">#FF6B7280</color>
+</resources>

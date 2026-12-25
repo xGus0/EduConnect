@@ -1,0 +1,27 @@
+{
+  "version": "1.8.2",
+  "technical_version": "1.8.2",
+  "channel": "stable",
+  "build_number": 22,
+  "developer": "Gusdev Apps",
+  "website": "https://educonnect.gusdev.online",
+  "signature": "Gusdev Apps (educonnect.gusdev.online)",
+  "release_date": "2026-11-05",
+  "apk_file_name": "educonnect-1.8.2.apk",
+  "size_bytes": 87297656,
+  "size_mb": 83.25,
+  "sha256": "a9aeadd874320cc7f13ecc67510b42026f27432b3507fd09ea678b9b90431959",
+  "download_url": "https://github.com/xGus0/EduConnect/releases/download/v1.8.2/educonnect-1.8.2.apk",
+  "force_update": false,
+  "min_supported_build": 17,
+  "changelog": [
+    "Perfil com nome completo mais legível e exportação PDF sem falso sucesso ao cancelar",
+    "HolMium ignora mensagens vazias antes do aviso de privacidade",
+    "Fluxo de recuperação de senha em etapas; depende de ativação do backend e envio de e-mail no servidor",
+    "Retorno da redefinição reinicia a solicitação sem reutilizar código já consumido",
+    "Correções de contraste dos rascunhos no tema escuro e estabilidade do editor da Agenda",
+    "Melhoria de texto envia a disciplina selecionada para autorização do professor",
+    "Agenda com título livre e detalhes opcionais, sem seletor obrigatório de tipo",
+    "HolMium e sugestões de texto dependem da disponibilidade e autorização do servidor; esta publicação não ativa IA remota"
+  ]
+}

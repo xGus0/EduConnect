@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Seu acesso ao EduConnect</title>
+</head>
+<body style="margin:0;padding:0;background-color:#f4f6fb;color:#0a1030;font-family:Arial,Helvetica,sans-serif;">
+  <!-- Application invitation sender template, not Supabase Auth.
+       HTML-escape {{ID}}, {{USERNAME}} and {{CODE}} when replacing them.
+       The sender must validate CODE as exactly four numeric digits (including leading zeroes).
+       Attach 'assest essenciais/imagem do assest fundo top.png' inline with
+       Content-ID: educonnect-header (Resend attachments.content_id = 'educonnect-header').
+       Never publish or store a populated copy. -->
+  <div style="display:none;font-size:1px;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden;color:#f4f6fb;">Seus dados para ativar a conta no aplicativo EduConnect.</div>
+  <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" bgcolor="#f4f6fb" style="border-collapse:collapse;background-color:#f4f6fb;">
+    <tr>
+      <td align="center" style="padding:28px 12px 40px;">
+        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="600" bgcolor="#ffffff" style="width:100%;max-width:600px;border-collapse:collapse;background-color:#ffffff;">
+          <tr>
+            <td bgcolor="#0a1030" style="background-color:#0a1030;">
+              <img src="cid:educonnect-header" alt="EduConnect — Aprender, conectar, evoluir" width="600" border="0" style="display:block;width:100%;max-width:600px;height:auto;border:0;color:#ffffff;font-family:Arial,Helvetica,sans-serif;font-size:17px;line-height:24px;text-align:left;">
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:36px 32px 12px;">
+              <h1 style="margin:0 0 16px;color:#0a1030;font-size:30px;line-height:37px;letter-spacing:-0.5px;font-weight:700;">Seu acesso começa aqui</h1>
+              <p style="margin:0;color:#394258;font-size:16px;line-height:25px;">Sua conta EduConnect foi criada. Para ativá-la, abra o aplicativo e use os dados abaixo para criar sua senha.</p>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:18px 32px 0;">
+              <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" bgcolor="#f0edff" style="width:100%;border-collapse:collapse;background-color:#f0edff;">
+                <tr><td style="padding:22px 20px 8px;color:#0a1030;font-size:17px;line-height:24px;font-weight:700;">Dados para seu primeiro acesso</td></tr>
+                <tr><td style="padding:12px 20px 0;color:#394258;font-size:13px;line-height:19px;font-weight:700;">ID</td></tr>
+                <tr><td style="padding:4px 20px 12px;color:#262064;font-size:17px;line-height:24px;font-weight:700;overflow-wrap:anywhere;word-break:break-word;">{{ID}}</td></tr>
+                <tr><td style="padding:0 20px;color:#394258;font-size:13px;line-height:19px;font-weight:700;">Nome de usuário</td></tr>
+                <tr><td style="padding:4px 20px 12px;color:#262064;font-size:17px;line-height:24px;font-weight:700;overflow-wrap:anywhere;word-break:break-word;">{{USERNAME}}</td></tr>
+                <tr><td style="padding:0 20px;color:#394258;font-size:13px;line-height:19px;font-weight:700;">Código de ativação (4 dígitos)</td></tr>
+                <tr><td style="padding:4px 20px 22px;color:#262064;font-family:Consolas,Menlo,monospace;font-size:22px;line-height:29px;letter-spacing:2px;font-weight:700;">{{CODE}}</td></tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:26px 32px 32px;">
+              <p style="margin:0 0 10px;color:#0a1030;font-size:16px;line-height:23px;font-weight:700;">Como ativar sua conta</p>
+              <p style="margin:0 0 9px;color:#394258;font-size:15px;line-height:24px;">1. Abra o aplicativo EduConnect e selecione <strong>Ativar conta</strong>.</p>
+              <p style="margin:0 0 9px;color:#394258;font-size:15px;line-height:24px;">2. Informe seu ID <strong>ou</strong> nome de usuário e o código de ativação de 4 dígitos acima.</p>
+              <p style="margin:0 0 9px;color:#394258;font-size:15px;line-height:24px;">3. Crie uma senha para concluir a ativação.</p>
+              <p style="margin:0;color:#394258;font-size:14px;line-height:22px;">Este código vence em 24 horas e é bloqueado após três tentativas incorretas. Após vencer, solicite um novo convite à administração.</p>
+            </td>
+          </tr>
+          <tr>
+            <td bgcolor="#f4f6fb" style="padding:20px 32px 24px;background-color:#f4f6fb;color:#525c70;font-size:13px;line-height:21px;">
+              Não compartilhe seu código. Se você não esperava este convite, entre em contato com a administração da sua escola.<br><br>
+              EduConnect · Mensagem automática sobre acesso à conta.
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
